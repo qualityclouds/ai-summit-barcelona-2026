@@ -145,7 +145,7 @@ curl -X POST http://localhost:3000/tasks -d '{"title":"write the talk"}'
 
 ## After the workshop
 
-- Norma's free tier is permanent, not a trial: one certificate a month, and [the plans](https://qualityclouds.ai/pricing/norma) are there if you outgrow it. Point it at your own repository: [norma.qualityclouds.com](https://norma.qualityclouds.com)
+- Norma's Free plan is permanent, not a trial: one repository and unlimited checks, and [the plans](https://qualityclouds.ai/pricing/norma) are there if you outgrow it. Point it at your own repository: [norma.qualityclouds.com](https://norma.qualityclouds.com)
 - Once you are in a repository you own, link it so checks and findings are attributed to it. Ask your agent:
 
   ```
